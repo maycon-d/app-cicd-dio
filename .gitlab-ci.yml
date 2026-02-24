@@ -27,4 +27,4 @@ deploy_gcp:
     - chmod 400 $SSH_KEY
   
   script:
-    - ssh -o StrictHostKeyCheckink=no -i $SSH_KEY gcp@$SSH_SERVER "sudo rm -Rf ./app-cicd-dio/ && sudo git clone git@gitlab.com:Mdeivison/app-cicd-dio.git && cd app-cicd-dio && suso chmod +x ./script.sh && sudo ./script.sh"
+    - ssh -o StrictHostKeyCheckink=no -i $SSH_KEY gcp@$SSH_SERVER "sudo rm -Rf ./app-cicd-dio/ && sudo git clone https://gitlab.com/Mdeivison/app-cicd-dio.git && cd app-cicd-dio && suso chmod +x ./script.sh && sudo ./script.sh"
