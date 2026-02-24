@@ -1,5 +1,6 @@
 stages:
   - build 
+  - deploy_gcp
 
 build_images:
   stage: build
@@ -17,3 +18,13 @@ build_images:
   script:
     - docker build -t maycond7/app-cicd-dio:1.0 app/.
     - docker push maycond7/app-cicd-dio:1.0
+
+deploy_gcp:
+
+  stage: deploy_gcp
+
+  before_script:
+    - chmod 400 $SSH_KEY
+  
+  script:
+    - ssh -o StrictHostKeyCheckink=no -i $SSH_KEY gcp@$SSH_SERVER "sudo rm -Rf ./app-cicd-dio/ && sudo git clone git@gitlab.com:Mdeivison/app-cicd-dio.git && cd app-cicd-dio && suso chmod +x ./script.sh && sudo ./script.sh"
