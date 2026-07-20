@@ -165,4 +165,6 @@ Durante este projeto foram praticados conceitos importantes de DevOps, como:
 Estudante de Análise e Desenvolvimento de Sistemas, com foco em **Cloud Computing**, **DevOps** e **AWS**.
 
 * GitHub: https://github.com/maycon-d
-* LinkedIn: *(adicione o link do seu perfil)*
+* LinkedIn: www.linkedin.com/in/maycon-deivison
+
+
